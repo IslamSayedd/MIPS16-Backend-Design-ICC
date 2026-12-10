@@ -1,0 +1,83 @@
+ 
+****************************************
+Report : clock tree
+Design : mips_16
+Version: G-2012.06-ICC-SP2
+Date   : Sun Dec 23 08:29:32 2018
+****************************************
+
+Information: Float pin scale factor for the 'max' operating condition of scenario 'default' is set to 1.000 (CTS-375)
+
+============ Global Skew Report ================
+
+Clock Tree Name                : "clk"
+Clock Period                   : 2.50000        
+Clock Tree root pin            : "clk"
+Number of Levels               : 5
+Number of Sinks                : 4240
+Number of CT Buffers           : 626
+Number of CTS added gates      : 0
+Number of Preexisting Gates    : 0
+Number of Preexisting Buf/Inv  : 71
+Total Number of Clock Cells    : 697
+Total Area of CT Buffers       : 548.22485      
+Total Area of CT cells         : 626.95996      
+Max Global Skew                : 0.12034   
+Number of MaxTran Violators    : 0
+Number of MaxCap Violators     : 0
+Number of MaxFanout Violators  : 0
+
+
+Operating Condition               worst
+Clock global Skew                 0.120
+Longest path delay                0.212
+Shortest path delay               0.092
+
+The longest path delay end pin: datamem/ram_reg_199__1_/CK
+The shortest path delay end pin: datamem/ram_reg_90__12_/CK
+
+The longest Path:
+Pin           Cap                 Fanout    Trans     Incr      Arri
+--------------------------------------------------------------------------------
+clk           0.000                      1  0.000     0.000     0.000     r
+clk           66.643                    10  0.010     0.009     0.009     r
+datamem/CLKBUF_X2_G2B2I1/A
+              66.643                     1  0.015     0.017     0.026     r
+datamem/CLKBUF_X2_G2B2I1/Z
+              26.476                     7  0.024     0.054     0.080     r
+datamem/CLKBUF_X3_G2B1I121/A
+              26.476                     1  0.024     0.001     0.080     r
+datamem/CLKBUF_X3_G2B1I121/Z
+              14.451                     9  0.011     0.048     0.128     r
+datamem/U13050/A
+              14.451                     1  0.011     0.000     0.129     r
+datamem/U13050/Z
+              16.973                    10  0.013     0.043     0.172     r
+datamem/CLKBUF_X1_G3B1I193/A
+              16.973                     1  0.013     0.001     0.172     r
+datamem/CLKBUF_X1_G3B1I193/Z
+              4.917                      4  0.011     0.040     0.212     r
+datamem/ram_reg_199__1_/CK
+              4.917                      0  0.011     0.000     0.212     r
+[clock delay]                                                   0.212
+--------------------------------------------------------------------------------
+
+The Shortest Path:
+Pin           Cap                 Fanout    Trans     Incr      Arri
+--------------------------------------------------------------------------------
+clk           0.000                      1  0.000     0.000     0.000     r
+clk           66.643                    10  0.010     0.009     0.009     r
+datamem/CLKBUF_X3_G2B1I8/A
+              66.643                     1  0.011     0.008     0.017     r
+datamem/CLKBUF_X3_G2B1I8/Z
+              12.068                     7  0.010     0.039     0.056     r
+datamem/U13122/A
+              12.068                     1  0.010     0.000     0.056     r
+datamem/U13122/Z
+              9.514                      8  0.011     0.035     0.091     r
+datamem/ram_reg_90__12_/CK
+              9.514                      0  0.011     0.000     0.092     r
+[clock delay]                                                   0.092
+--------------------------------------------------------------------------------
+
+1

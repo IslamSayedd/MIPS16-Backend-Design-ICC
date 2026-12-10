@@ -1,0 +1,66 @@
+ 
+****************************************
+Report : clock tree
+Design : mips_16
+Version: G-2012.06-ICC-SP2
+Date   : Tue Dec 25 09:26:24 2018
+****************************************
+
+
+============ Global Skew Report ================
+
+Clock Tree Name                : "clk"
+Clock Period                   : 2.50000        
+Clock Tree root pin            : "clk"
+Number of Levels               : 3
+Number of Sinks                : 4240
+Number of CT Buffers           : 0
+Number of CTS added gates      : 0
+Number of Preexisting Gates    : 0
+Number of Preexisting Buf/Inv  : 101
+Total Number of Clock Cells    : 101
+Total Area of CT Buffers       : 0.00000        
+Total Area of CT cells         : 153.48207      
+Max Global Skew                : 0.23487   
+Number of MaxTran Violators    : 0
+Number of MaxCap Violators     : 0
+Number of MaxFanout Violators  : 0
+
+
+Operating Condition               worst
+Clock global Skew                 0.235
+Longest path delay                0.243
+Shortest path delay               0.008
+
+The longest path delay end pin: datamem/ram_reg_244__10_/CK
+The shortest path delay end pin: pc_current_reg_7_/CK
+
+The longest Path:
+Pin           Cap                 Fanout    Trans     Incr      Arri
+--------------------------------------------------------------------------------
+clk           0.000                      1  0.000     0.000     0.000     r
+clk           52.024                    21  0.000     0.000     0.000     r
+datamem/U13045/A
+              52.024                     1  0.017     0.020     0.020     r
+datamem/U13045/Z
+              189.556                   56  0.042     0.069     0.089     r
+datamem/U13100/A
+              189.556                    1  0.058     0.060     0.149     r
+datamem/U13100/Z
+              53.669                    46  0.033     0.090     0.238     r
+datamem/ram_reg_244__10_/CK
+              53.669                     0  0.033     0.005     0.243     r
+[clock delay]                                                   0.243
+--------------------------------------------------------------------------------
+
+The Shortest Path:
+Pin           Cap                 Fanout    Trans     Incr      Arri
+--------------------------------------------------------------------------------
+clk           0.000                      1  0.000     0.000     0.000     r
+clk           52.024                    21  0.000     0.000     0.000     r
+pc_current_reg_7_/CK
+              52.024                     0  0.007     0.008     0.008     r
+[clock delay]                                                   0.008
+--------------------------------------------------------------------------------
+
+1

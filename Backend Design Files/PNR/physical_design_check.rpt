@@ -1,0 +1,53 @@
+Information: Disabling timing checks inside check_ilm 
+Information: Disabling timing checks inside check_block_abstraction 
+checking tluplus...
+CPD_Runtime: ::check_tlu_plus_files CPU:          0 s (  0.00 hr) MEM 244 Mb
+checking physical objects...
+CPD_Runtime: ::get_placement_area CPU:          0 s (  0.00 hr) MEM 244 Mb
+CPD_Runtime: report_routing_metal_info CPU:          0 s (  0.00 hr) MEM 244 Mb
+CPD_Runtime: check_track_and_unit CPU:          0 s (  0.00 hr) MEM 244 Mb
+CPD_Runtime: check_layer_direction CPU:          0 s (  0.00 hr) MEM 244 Mb
+CPD_Runtime: check_physical_only_ports CPU:          0 s (  0.00 hr) MEM 244 Mb
+checking database...
+CPD_Runtime: ::check_database CPU:          0 s (  0.00 hr) MEM 244 Mb
+CPD_Runtime: report_taint -dump_errors CPU:          0 s (  0.00 hr) MEM 244 Mb
+Information: Disabling check_timing in check_physical_design
+checking HFN/ideal/dont_touch nets...
+CPD_Runtime: check_for_HFN_dont_touch_nets CPU:          0 s (  0.00 hr) MEM 244 Mb
+Information: Disabling timing checks inside check_ilm
+CPD_Runtime: check_ilm -stage pre_place_opt CPU:          0 s (  0.00 hr) MEM 244 Mb
+Information: Disabling timing checks inside check_block_abstraction
+CPD_Runtime: check_block_abstraction -stage pre_place_opt CPU:          0 s (  0.00 hr) MEM 244 Mb
+checking placement constraints...
+CPD_Runtime: check_placement_utilization_violation CPU:          0 s (  0.00 hr) MEM 244 Mb
+checking for unconnected tie pins...
+CPD_Runtime: cpd_check_tie_connection CPU:          0 s (  0.00 hr) MEM 244 Mb
+checking for too many Restricted cells...
+CPD_Runtime: cpd_check_cells_restrictions CPU:          0 s (  0.00 hr) MEM 244 Mb
+check bounds...
+CPD_Runtime: check_bound_utilization CPU:          0 s (  0.00 hr) MEM 244 Mb
+CPD_Runtime: check_bounds CPU:          0 s (  0.00 hr) MEM 244 Mb
+CPD_Runtime: placement_check CPU:          0 s (  0.00 hr) MEM 244 Mb
+CPD_Runtime: report_fp_placement CPU:          0 s (  0.00 hr) MEM 244 Mb
+CPD_Runtime: ::check_physical_constraints CPU:          1 s (  0.00 hr) MEM 244 Mb
+Number of Undocumented Errors: 0
+**************************************************
+Report : check_physical_design
+Stage  : pre_place_opt
+Design : mips_16
+Version: G-2012.06-ICC-SP2
+Date   : Tue Dec 25 09:21:28 2018
+**************************************************
+Total messages: 0 errors, 1 warnings
+
+-----------------------------------------------
+Other Warning Summary for check_physical_design
+-----------------------------------------------
+
+  ---------------------------------------------------------------------------
+  ID		Occurrences	Title
+  ---------------------------------------------------------------------------
+  MW-349	1		Cell contains tie connections which are not con...
+  ---------------------------------------------------------------------------
+dump check_physical_design result to file ./cpd_pre_place_opt_2018Dec25092127_6634/index.html
+1

@@ -1,0 +1,71 @@
+Information: linking reference library : /home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Back_End/mdb. (PSYN-878)
+Warning: Could not find a valid driver for the hierarchical Power net 'VDD'. (MWDC-285)
+Warning: Could not find a valid driver for the hierarchical Ground net 'VSS'. (MWDC-285)
+Information: Loading local_link_library attribute {NangateOpenCellLibrary_ss0p95vn40c.db}. (MWDC-290)
+
+  Linking design 'mips_16'
+  Using the following designs and libraries:
+  --------------------------------------------------------------------------
+  * (9 designs)               mips_16.CEL, etc
+  NangateOpenCellLibrary_ss0p95vn40c (library) /home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM/NangateOpenCellLibrary_ss0p95vn40c.db
+
+Load global CTS reference options from NID to stack
+# GUI Debug: Building dc from empty. -- Time: 528ms
+Information: The design has horizontal rows, and Y-symmetry has been used for sites. (MWDC-217)
+Floorplan loading succeeded.
+Information: Disabling timing checks inside check_ilm 
+Information: Disabling timing checks inside check_block_abstraction 
+checking tluplus...
+CPD_Runtime: ::check_tlu_plus_files CPU:          0 s (  0.00 hr) MEM 244 Mb
+checking physical objects...
+CPD_Runtime: ::get_placement_area CPU:          0 s (  0.00 hr) MEM 244 Mb
+CPD_Runtime: report_routing_metal_info CPU:          0 s (  0.00 hr) MEM 244 Mb
+CPD_Runtime: check_track_and_unit CPU:          0 s (  0.00 hr) MEM 244 Mb
+CPD_Runtime: check_layer_direction CPU:          0 s (  0.00 hr) MEM 244 Mb
+CPD_Runtime: check_physical_only_ports CPU:          0 s (  0.00 hr) MEM 244 Mb
+checking database...
+CPD_Runtime: ::check_database CPU:          0 s (  0.00 hr) MEM 244 Mb
+CPD_Runtime: report_taint -dump_errors CPU:          0 s (  0.00 hr) MEM 244 Mb
+Information: Disabling check_timing in check_physical_design
+checking HFN/ideal/dont_touch nets...
+CPD_Runtime: check_for_HFN_ideal CPU:          0 s (  0.00 hr) MEM 244 Mb
+CPD_Runtime: check_for_dont_touch_net_with_drc_violation CPU:          0 s (  0.00 hr) MEM 244 Mb
+Information: Disabling timing checks inside check_ilm
+CPD_Runtime: check_ilm -stage pre_clock_opt CPU:          0 s (  0.00 hr) MEM 244 Mb
+Information: Disabling timing checks inside check_block_abstraction
+CPD_Runtime: check_block_abstraction -stage pre_clock_opt CPU:          0 s (  0.00 hr) MEM 244 Mb
+Information: Enabling timing checks inside check_ilm
+Information: Enabling timing checks inside check_block_abstraction
+checking placement constraints...
+CPD_Runtime: check_placement_utilization_violation CPU:          0 s (  0.00 hr) MEM 244 Mb
+CPD_Runtime: check_legality_violation CPU:          1 s (  0.00 hr) MEM 244 Mb
+checking for unconnected tie pins...
+CPD_Runtime: cpd_check_tie_connection CPU:          0 s (  0.00 hr) MEM 244 Mb
+checking for too many Restricted cells...
+CPD_Runtime: cpd_check_cells_restrictions CPU:          0 s (  0.00 hr) MEM 244 Mb
+CPD_Runtime: check_unplaced_cells CPU:          0 s (  0.00 hr) MEM 244 Mb
+checking clock trees...
+CPD_Runtime: check_clock_tree CPU:          0 s (  0.00 hr) MEM 244 Mb
+checking clock routing rules...
+CPD_Runtime: check_net_routing_rules CPU:          0 s (  0.00 hr) MEM 244 Mb
+Number of Undocumented Errors: 0
+**************************************************
+Report : check_physical_design
+Stage  : pre_clock_opt
+Design : mips_16
+Version: G-2012.06-ICC-SP2
+Date   : Tue Dec 25 09:26:24 2018
+**************************************************
+Total messages: 0 errors, 2 warnings
+
+-----------------------------------------
+Warning Summary for check_physical_design
+-----------------------------------------
+
+  ---------------------------------------------------------------------------
+  ID		Occurrences	Title
+  ---------------------------------------------------------------------------
+  PSYN-523	2		Geometries are not integer multiple of width or...
+  ---------------------------------------------------------------------------
+dump check_physical_design result to file ./cpd_pre_clock_opt_2018Dec25092623_6634/index.html
+1
