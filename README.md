@@ -139,20 +139,4 @@ Reports are written to `reports/`. Check them against the targets above.
 - What reduced area, and what pushed frequency past 400 MHz
 - The final area-delay product compared with the reference run
 
----
 
-## 👥 Team
-
-| Name | Email |
-|------|-------|
-| *Member 1* | *email* |
-| *Member 2* | *email* |
-| *Member 3* | *email* |
-
-**Department:** *Your department / university*
-
----
-
-## 📜 License
-
-Developed for educational purposes. Add a license before making the repository public.
